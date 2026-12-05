@@ -87,13 +87,13 @@ Por que top-2-box em vez da média: as notas se distribuem quase por igual de 1 
 
 ## Dados
 
-Base de 2.000 avaliações de uma palestra de Power BI (15/03/2025), disponibilizada pela EBAC no curso de Analista de Dados e Power BI para fins de estudo.
+Base de 2.000 avaliações de uma palestra de Power BI (15/03/2025), em dados de exemplo.
 
 ## Arquivos
 
 | Arquivo | Conteúdo |
 | --- | --- |
-| `projeto_final_avaliacao_palestra.pbix` | Dashboard completo (abrir no Power BI Desktop, gratuito) |
+| `avaliacao_palestra.pbix` | Dashboard completo (abrir no Power BI Desktop, gratuito) |
 | `docs/apresentacao_resumo.pdf` | Apresentação de 4 slides para os organizadores |
 | `img/` | Imagens usadas neste README |
 
